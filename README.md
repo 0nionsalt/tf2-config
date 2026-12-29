@@ -1,4 +1,4 @@
-# tf2 config
+# 0nion-config
 
 A config for Team Fortress 2.
 
